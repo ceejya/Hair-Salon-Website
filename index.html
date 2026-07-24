@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      document.documentElement.classList.replace('no-js', 'js')
+      window.addEventListener('load', () => {
+        window.setTimeout(() => document.documentElement.classList.add('app-ready'), 350)
+      })
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/hero.png" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dara Hair Salon | Premium Hair Styling</title>
+    <meta name="description" content="Dara Hair Salon — Premium hairstyling services. Book your appointment today for braids, locs, twists, and more." />
+    <style>
+      body {
+        background: #050505;
+      }
+
+      #page-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        background: #050505;
+        transition: opacity 420ms ease, visibility 420ms ease;
+      }
+
+      #page-loader span {
+        width: 44px;
+        height: 44px;
+        border: 1px solid rgba(221, 184, 146, 0.22);
+        border-top-color: #ddb892;
+        border-radius: 999px;
+        animation: dara-loader-spin 850ms linear infinite;
+      }
+
+      html.app-ready #page-loader,
+      html.no-js #page-loader {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      @keyframes dara-loader-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="page-loader" aria-hidden="true"><span></span></div>
+
+   
+    <nav id="navbar" class="site-nav fixed top-0 left-0 w-full z-50 transition-all duration-500 ease-in-out">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 flex items-center justify-between h-20">
+        
+        <a href="#home" class="logo-lockup flex items-center gap-3" aria-label="Dara Hair Salon home">
+          <img id="logo-img" src="/daralogo.jpg" alt="Dara Hair Salon" class="h-11 w-11 rounded-full object-cover border border-white/25 transition-all duration-500" />
+          <span id="logo-text" class="text-lg sm:text-xl font-semibold tracking-wide text-white transition-colors duration-500" style="font-family: 'Playfair Display', serif;">
+            DARA HAIR
+          </span>
+        </a>
+
+     
+        <ul class="hidden md:flex items-center gap-10 lg:gap-12">
+          <li><a href="#home" class="nav-link text-white/90 hover:text-white text-sm font-medium tracking-wide uppercase transition-colors duration-300">Home</a></li>
+          <li><a href="#gallery" class="nav-link text-white/90 hover:text-white text-sm font-medium tracking-wide uppercase transition-colors duration-300">Gallery</a></li>
+          <li><a href="#pricing" class="nav-link text-white/90 hover:text-white text-sm font-medium tracking-wide uppercase transition-colors duration-300">Pricing</a></li>
+          <li><a href="#contact" class="nav-link text-white/90 hover:text-white text-sm font-medium tracking-wide uppercase transition-colors duration-300">Contact</a></li>
+          <li>
+            <a href="https://wa.me/447475645959" target="_blank" rel="noreferrer" class="nav-link-cta ml-2 bg-white/10 backdrop-blur-sm text-white border border-white/30 px-6 py-2.5 rounded-full text-sm font-semibold uppercase tracking-wide hover:bg-white hover:text-black transition-all duration-300">
+              Book Now
+            </a>
+          </li>
+        </ul>
+
+        
+        <button id="menu-btn" class="menu-btn md:hidden z-50" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+
+      
+      <div id="mobile-menu" class="mobile-menu hidden md:hidden absolute top-full left-0 w-full">
+        <ul class="flex flex-col gap-1 px-5 py-5">
+          <li><a href="#home" class="mobile-link">Home</a></li>
+          <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+          <li><a href="#pricing" class="mobile-link">Pricing</a></li>
+          <li><a href="#contact" class="mobile-link">Contact</a></li>
+          <li>
+            <a href="https://wa.me/447475645959" target="_blank" rel="noreferrer" class="mobile-cta">
+              Book Now
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+   
+    <section id="home" class="min-h-screen bg-black pt-28 pb-16 flex items-center justify-center relative overflow-hidden">
+     
+      <div class="absolute top-1/4 right-0 w-96 h-96 bg-[#b08968]/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-1/4 left-0 w-96 h-96 bg-[#ddb892]/5 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center relative z-10">
+        
+        <div class="lg:col-span-7 flex flex-col items-start text-left space-y-6 md:space-y-8">
+          
+          <div class="hero-pill inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#b08968] animate-pulse"></span>
+            <span class="text-xs font-semibold uppercase tracking-widest text-[#ddb892]">Premium Hair Experience</span>
+          </div>
+
+          <h1 class="hero-title text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.1] font-heading">
+            Elevate Your Hair.<br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#ddb892] via-[#b08968] to-[#ddb892]">Express Your Style.</span>
+          </h1>
+
+          <p class="hero-desc text-white/70 text-base md:text-lg max-w-xl leading-relaxed font-light">
+            Step into a world of tailored luxury. Guided by over a half-decade of artistry, we craft custom braids, locs, and premium styles designed to celebrate your authentic beauty.
+          </p>
+
+          <div class="hero-buttons flex flex-wrap items-center gap-4 pt-2">
+            <a href="https://wa.me/447475645959" target="_blank" rel="noreferrer" class="px-8 py-4 rounded-full bg-gradient-to-r from-[#b08968] to-[#ddb892] text-black font-semibold uppercase tracking-wider text-sm hover:scale-105 active:scale-95 transition-all duration-300 shadow-lg shadow-[#b08968]/20">
+              Book Appointment
+            </a>
+            <a href="#gallery" class="px-8 py-4 rounded-full border border-white/20 text-white font-semibold uppercase tracking-wider text-sm hover:bg-white hover:text-black transition-all duration-300">
+              Explore Gallery
+            </a>
+          </div>
+
+        </div>
+
+        
+        <div class="lg:col-span-5 flex justify-center relative">
+          <div class="hero-image-wrapper relative w-full max-w-[320px] aspect-[4/5] overflow-hidden">
+            <img src="/hero.png" alt="Dara Hair Salon Premium Style" class="w-full h-full object-cover transform scale-105 hover:scale-100 transition-transform duration-700 ease-out" />
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+   
+    <section id="gallery" class="gallery-section bg-[#faf7f2]">
+      <div class="gallery-shell max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="gallery-header">
+          <h2 class="gallery-title font-heading">Our Past Work</h2>
+          <p class="gallery-copy">
+            A curated collection showcasing elegance, detail, and confident styling.
+          </p>
+        </div>
+
+        <div class="gallery-grid" aria-label="Dara Hair Salon gallery preview">
+          <a href="#book" class="gallery-card">
+            <img src="/j-morgan-yWcWeMGVPjk-unsplash.jpg" alt="Premium style gallery placeholder" />
+            <span class="gallery-overlay">
+              <span class="gallery-category">Hair Styling</span>
+              <span class="gallery-name">Braids</span>
+            </span>
+          </a>
+
+          <a href="#book" class="gallery-card">
+            <img src="/larry-george-ii-rZUUJ-WyAM0-unsplash.jpg" alt="Detailed style gallery placeholder" />
+            <span class="gallery-overlay">
+              <span class="gallery-category">Hair Styling</span>
+              <span class="gallery-name">Locs</span>
+            </span>
+          </a>
+
+          <a href="#book" class="gallery-card">
+            <img src="/dejiour-etienne-dGURxRQE-_o-unsplash.jpg" alt="Luxury style gallery placeholder" />
+            <span class="gallery-overlay">
+              <span class="gallery-category">Hair Styling</span>
+              <span class="gallery-name">Twists</span>
+            </span>
+          </a>
+
+          <a href="#book" class="gallery-card">
+            <img src="/praise-judah-h00QRko_Ekc-unsplash.jpg" alt="Salon gallery placeholder" />
+            <span class="gallery-overlay">
+              <span class="gallery-category">Hair Styling</span>
+              <span class="gallery-name">Wig Styling</span>
+            </span>
+          </a>
+
+        
+          <a href="#book" class="gallery-card">
+            <img src="/malama-mushitu-S2QtsqLkysk-unsplash.jpg" alt="Protective style gallery placeholder" />
+            <span class="gallery-overlay">
+              <span class="gallery-category">Hair Styling</span>
+              <span class="gallery-name">Protective Styles</span>
+            </span>
+          </a>
+
+          <a href="#book" class="gallery-card">
+            <img src="/gromovataya-woman-3083516.jpg" alt="Finishing detail gallery placeholder" />
+            <span class="gallery-overlay">
+              <span class="gallery-category">Hair Styling</span>
+              <span class="gallery-name">Finishing Detail</span>
+            </span>
+          </a>
+
+          
+        </div>
+
+        <div class="gallery-cta">
+          <h3 class="font-heading">Want to see more?</h3>
+          <p>Explore the full range of signature looks and book your next appointment.</p>
+          <a href="https://wa.me/447475645959" target="_blank" rel="noreferrer">Book Your Style</a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="pricing" class="pricing-section bg-white">
+      <span id="book" class="section-anchor" aria-hidden="true"></span>
+      <div class="pricing-shell max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="pricing-header">
+          <span class="pricing-kicker">Packages & Pricing</span>
+          <h2 class="pricing-title font-heading">Investment</h2>
+          <p class="pricing-copy">
+            Clean, polished styles tailored to your hair, your routine, and your confidence.
+          </p>
+        </div>
+
+        <div class="pricing-grid" aria-label="Dara Hair Salon package pricing">
+          <article class="pricing-card">
+            <div class="pricing-card-inner">
+              <div class="pricing-card-head">
+                <div class="pricing-icon" aria-hidden="true">C</div>
+                <h3 class="font-heading">Cornrows</h3>
+              </div>
+
+              <div class="pricing-price-block">
+                <div class="price-main">
+                  <span>From</span>
+                  <strong>£55</strong>
+                </div>
+                <p>Sleek, neat, timeless styling for a polished everyday look.</p>
+              </div>
+
+              <ul class="pricing-features">
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Clean parting</strong><em>Sharp sections with a polished salon finish.</em></span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Low maintenance</strong><em>Ideal for neat styling that lasts through the week.</em></span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Design options</strong><em>Feed-in and creative designs available by consultation.</em></span>
+                </li>
+              </ul>
+            </div>
+
+            <a href="https://wa.me/447475645959" target="_blank" rel="noreferrer" class="pricing-button"><span>Book Cornrows</span><span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="pricing-card pricing-card-featured">
+            <div class="pricing-badge">Most requested</div>
+            <div class="pricing-card-inner">
+              <div class="pricing-card-head">
+                <div class="pricing-icon" aria-hidden="true">B</div>
+                <h3 class="font-heading">Braids</h3>
+              </div>
+
+              <div class="pricing-price-block">
+                <div class="price-main">
+                  <span>From</span>
+                  <strong>£95</strong>
+                </div>
+                <p>Knotless, box, and goddess braids designed to feel neat, lightweight, and long-lasting.</p>
+              </div>
+
+              <ul class="pricing-features">
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Knotless braids</strong><em>A softer, flatter finish with reduced tension.</em></span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Box braids</strong><em>Classic protective styling with clean structure.</em></span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Goddess braids</strong><em>Soft detail and elegant movement for a premium look.</em></span>
+                </li>
+              </ul>
+            </div>
+
+            <a href="https://wa.me/447475645959" target="_blank" rel="noreferrer" class="pricing-button"><span>Book Braids</span><span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="pricing-card">
+            <div class="pricing-card-inner">
+              <div class="pricing-card-head">
+                <div class="pricing-icon" aria-hidden="true">R</div>
+                <h3 class="font-heading">Hair Relaxer</h3>
+              </div>
+
+              <div class="pricing-price-block">
+                <div class="price-main">
+                  <span>From</span>
+                  <strong>£55</strong>
+                </div>
+                <p>Smooth, healthy, flawless results with wash, treatment, and finish included.</p>
+              </div>
+
+              <ul class="pricing-features">
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Wash included</strong><em>Prepared properly before your relaxer service.</em></span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Treatment included</strong><em>Added care to support a healthier-looking finish.</em></span>
+                </li>
+                <li>
+                  <span class="feature-check" aria-hidden="true"></span>
+                  <span><strong>Salon finish</strong><em>Completed with a smooth, styled final look.</em></span>
+                </li>
+              </ul>
+            </div>
+
+            <a href="https://wa.me/447475645959" target="_blank" rel="noreferrer" class="pricing-button"><span>Book Relaxer</span><span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+
+        <div id="contact" class="pricing-note">
+          <p>Final pricing may vary based on length, hair density, and added design detail.</p>
+          <a href="#contact">Have questions?</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews-section bg-[#faf7f2]">
+      <div class="reviews-shell max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="section-header">
+          <span class="section-kicker">Client Love</span>
+          <h2 class="section-title font-heading">What our clients say about their experience</h2>
+        </div>
+
+        <div class="reviews-grid" aria-label="Client reviews">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+            </div>
+            <p>“Dara made me feel comfortable from the moment I arrived. My knotless braids were neat, lightweight, and lasted beautifully.”</p>
+            <div class="review-client">
+              <span class="client-avatar" aria-hidden="true">AO</span>
+              <span>
+                <strong>Amara Okafor</strong>
+                <em>Verified Client</em>
+              </span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+            </div>
+            <p>“The finish was so polished and clean. I booked cornrows for a special week and got compliments every single day.”</p>
+            <div class="review-client">
+              <span class="client-avatar" aria-hidden="true">TB</span>
+              <span>
+                <strong>Tiana Brooks</strong>
+                <em>Verified Client</em>
+              </span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+              <span aria-hidden="true">★</span>
+            </div>
+            <p>“Professional, gentle, and really detailed. My relaxer service came out smooth without feeling rushed or harsh on my hair.”</p>
+            <div class="review-client">
+              <span class="client-avatar" aria-hidden="true">NS</span>
+              <span>
+                <strong>Nadine Smith</strong>
+                <em>Verified Client</em>
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section bg-white">
+      <div class="faq-shell max-w-5xl mx-auto px-6 lg:px-12">
+        <div class="section-header">
+          <span class="section-kicker">Your Questions, Answered</span>
+          <h2 class="section-title font-heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Everything you need to know before booking yyour London hair experience.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>How do I book an appointment?</summary>
+            <p>You can book an appointment by using our online booking system, calling us, or sending us a message through WhatsApp or Instagram. Simply choose your preferred service, date, and time, and we’ll confirm your appointment.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you accept walk-ins?</summary>
+            <p>Yes, we accept walk-ins when we have availability. However, we recommend booking an appointment in advance to ensure you get your preferred date and time.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I reschedule or cancel my appointment?</summary>
+            <p>Yes. You can reschedule or cancel your appointment by contacting us at least 24 hours before your scheduled time. This helps us accommodate other clients and find a new time that works for you.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is a deposit required to book?</summary>
+            <p>Yes. A deposit is required to secure your appointment. The deposit will be applied toward the total cost of your service and is generally non-refundable if you cancel without sufficient notice.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What happens if I’m late?</summary>
+            <p>We understand that delays can happen. We offer a 15-minute grace period. If you arrive later than that, we may need to shorten your service or reschedule your appointment to avoid affecting other clients.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+ 
+    <footer class="site-footer">
+      <div class="footer-shell max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo" aria-label="Dara Hair home">
+              <img src="/daralogo.jpg" alt="Dara Hair" />
+            </a>
+            <p>Creating timeless, elegant hair transformations for life's most precious moments.</p>
+          </div>
+
+          <nav class="footer-column" aria-label="Quick links">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#gallery">Portfolio</a></li>
+              <li><a href="#pricing">Services</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#reviews">Testimonials</a></li>
+              <li><a href="https://wa.me/447475645959" target="_blank" rel="noreferrer">Book Appointment</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-column">
+            <h3>Contact</h3>
+            <ul class="footer-contact">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.89.66 2.79a2 2 0 0 1-.45 2.11L8.05 9.89a16 16 0 0 0 6.06 6.06l1.27-1.27a2 2 0 0 1 2.11-.45c.9.31 1.83.53 2.79.66A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <a href="tel:+447475645959">+44 7475 645959</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"></path>
+                  <path d="m22 6-10 7L2 6"></path>
+                </svg>
+                <a href="mailto:darasimitoluwase01@gmail.com">darasimitoluwase01@gmail.com</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>London, United Kingdom</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Follow Us</h3>
+            <div class="footer-socials">
+              <a href="https://www.tiktok.com/@doraa_.19?_r=1&_t=ZS-98HOedwM2C7" target="_blank" rel="noreferrer" aria-label="Follow Dara Hair on TikTok">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14 3v10.25a4.75 4.75 0 1 1-4-4.68v2.56a2.25 2.25 0 1 0 1.5 2.12V3h2.5c.45 2.2 1.77 3.55 4 4.05v2.56A7.02 7.02 0 0 1 14 7.9z"></path>
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Follow Dara Hair on Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1"></circle>
+                </svg>
+              </a>
+              <a href="https://wa.me/447475645959" target="_blank" rel="noreferrer" aria-label="Message Dara Hair on WhatsApp">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3.5 20.5 5 16.8a8 8 0 1 1 2.2 2.2z"></path>
+                  <path d="M9.2 8.9c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.3.1.5-.1.7l-.4.5c.7 1.2 1.7 2.1 2.9 2.8l.5-.5c.2-.2.5-.2.8-.1l1.5.7c.3.1.4.3.4.6v.4c0 .4-.2.7-.6.9-.6.3-1.4.4-2.5.1-2.9-.8-5.4-3.3-6.2-6.2-.3-1-.1-1.8.2-2.4z"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Dara hair. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
